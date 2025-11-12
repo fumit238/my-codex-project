@@ -1,0 +1,32 @@
+{
+  "shifts": [
+    {"id": "mon-morning", "day": "Mon", "label": "09:00-13:00", "required": 2},
+    {"id": "mon-evening", "day": "Mon", "label": "13:00-18:00", "required": 1},
+    {"id": "tue-morning", "day": "Tue", "label": "09:00-13:00", "required": 2},
+    {"id": "tue-evening", "day": "Tue", "label": "13:00-18:00", "required": 1}
+  ],
+  "employees": [
+    {
+      "name": "Sato",
+      "availability": ["mon-morning", "mon-evening", "tue-morning"],
+      "preferred_shifts": ["mon-morning"],
+      "max_shifts": 3
+    },
+    {
+      "name": "Suzuki",
+      "availability": ["mon-morning", "tue-morning", "tue-evening"],
+      "preferred_shifts": ["tue-evening"],
+      "max_shifts": 2
+    },
+    {
+      "name": "Takahashi",
+      "availability": ["mon-evening", "tue-morning", "tue-evening"],
+      "max_shifts": 2
+    },
+    {
+      "name": "Tanaka",
+      "availability": ["mon-morning", "tue-evening"],
+      "max_shifts": 1
+    }
+  ]
+}
