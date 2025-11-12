@@ -1,0 +1,47 @@
+# 1週間分のサンプルシフト設定
+shifts:
+  - id: mon-morning
+    day: 月
+    label: "09:00-13:00"
+    required: 2
+  - id: mon-evening
+    day: 月
+    label: "13:00-18:00"
+    required: 1
+  - id: tue-morning
+    day: 火
+    label: "09:00-13:00"
+    required: 2
+  - id: tue-evening
+    day: 火
+    label: "13:00-18:00"
+    required: 1
+
+employees:
+  - name: 佐藤
+    availability:
+      - mon-morning
+      - mon-evening
+      - tue-morning
+    preferred_shifts:
+      - mon-morning
+    max_shifts: 3
+  - name: 鈴木
+    availability:
+      - mon-morning
+      - tue-morning
+      - tue-evening
+    preferred_shifts:
+      - tue-evening
+    max_shifts: 2
+  - name: 高橋
+    availability:
+      - mon-evening
+      - tue-morning
+      - tue-evening
+    max_shifts: 2
+  - name: 田中
+    availability:
+      - mon-morning
+      - tue-evening
+    max_shifts: 1
